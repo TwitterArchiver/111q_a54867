@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2127056909245263882",
+    "created_at": "2026-11-29T15:07:40.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:07:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127056909245263882"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2125891211542294528",
+          "start": 3,
+          "username": "LindllHalcv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127056909245263882",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126848495797891541",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LindllHalcv: 400fo抽奖啦 大家快来关注我 或者互fo\n一等奖52\n二等奖13.14\n三等奖5.2x2\n关注➕点赞➕转发抽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2127056909245263882",
+        "created_at": "2026-11-29T15:07:40.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:07:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127056909245263882"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2125891211542294528",
+              "start": 3,
+              "username": "LindllHalcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127056909245263882",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126848495797891541",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LindllHalcv: 400fo抽奖啦 大家快来关注我 或者互fo\n一等奖52\n二等奖13.14\n三等奖5.2x2\n关注➕点赞➕转发抽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125891211542294528",
+        "conversation_id": "2126848495797891541",
+        "created_at": "2026-11-29T01:19:30.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:19:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126848495797891541"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126848495797891541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1528,
+          "like_count": 55,
+          "quote_count": 0,
+          "reply_count": 43,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "400fo抽奖啦 大家快来关注我 或者互fo\n一等奖52\n二等奖13.14\n三等奖5.2x2\n关注➕点赞➕转发抽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "我是签签\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2127056909245263882",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1240,
+          "like_count": 7837,
+          "listed_count": 2,
+          "media_count": 345,
+          "tweet_count": 1876
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T09:57:35.000Z",
+        "description": "claude免费用户\n已有gpt plus、gemini pro订阅",
+        "id": "2125891211542294528",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2126987077937971467",
+        "name": "Lindell Hale🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125891211542294528/1795687364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125892058636570624/8-ZjFDrW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 112,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "LindllHalcv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2121224631201997241",
+    "created_at": "2026-11-13T12:52:17.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T13:52:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121224631201997241"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hepkirildi/sta…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/hepkirildi/status/2120763780812493155",
+          "start": 4,
+          "url": "https://t.co/pMnB4PGvki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121224631201997241",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120763780812493155",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "心情； https://t.co/pMnB4PGvki"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2121224631201997241",
+        "created_at": "2026-11-13T12:52:17.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:52:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121224631201997241"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hepkirildi/sta…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/hepkirildi/status/2120763780812493155",
+              "start": 4,
+              "url": "https://t.co/pMnB4PGvki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121224631201997241",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120763780812493155",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "心情； https://t.co/pMnB4PGvki"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1533945768565948418",
+        "conversation_id": "2120763780812493155",
+        "created_at": "2026-11-12T06:21:01.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:21:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120763780812493155"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120763780812493155",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4173,
+          "impression_count": 2208960,
+          "like_count": 127051,
+          "quote_count": 769,
+          "reply_count": 100,
+          "retweet_count": 31782
+        },
+        "reply_settings": "everyone",
+        "text": "özür dilerim bu aralar güzelleşmek için pek uğraşamadım. intihar etmemeye çalışıyorum da"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "任何一种选择也只是想让自己好好活下去\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2121224631201997241",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 1247,
+          "like_count": 7807,
+          "listed_count": 2,
+          "media_count": 354,
+          "tweet_count": 1873
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-06T22:55:58.000Z",
+        "description": "bir bela hasıl olur",
+        "id": "1533945768565948418",
+        "is_identity_verified": false,
+        "location": "El Salvador",
+        "most_recent_tweet_id": "2121186894318911523",
+        "name": "‎‏َ",
+        "pinned_tweet_id": "2049511912535195949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1533945768565948418/1794386964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080923598953304064/9CUxADXv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224385,
+          "following_count": 159576,
+          "like_count": 330386,
+          "listed_count": 58,
+          "media_count": 2354,
+          "tweet_count": 21122
+        },
+        "url": "",
+        "username": "hepkirildi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

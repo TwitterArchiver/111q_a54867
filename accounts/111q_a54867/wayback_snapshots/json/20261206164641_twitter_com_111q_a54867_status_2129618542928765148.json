@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2129618542928765148",
+    "created_at": "2026-12-06T16:46:41.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:46:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129618542928765148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "Oyama_Journal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129618542928765148",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 158
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128735075512815826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oyama_Journal: 我真的特别害怕那种不读书还爱思考的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2129618542928765148",
+        "created_at": "2026-12-06T16:46:41.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:46:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129618542928765148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "Oyama_Journal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129618542928765148",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 158
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128735075512815826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oyama_Journal: 我真的特别害怕那种不读书还爱思考的人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2128735075512815826",
+        "created_at": "2026-12-04T06:16:06.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T07:16:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128735075512815826"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128735075512815826",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 105575,
+          "like_count": 2788,
+          "quote_count": 47,
+          "reply_count": 138,
+          "retweet_count": 158
+        },
+        "reply_settings": "everyone",
+        "text": "我真的特别害怕那种不读书还爱思考的人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "我是签签\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2129618542928765148",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1962,
+          "following_count": 1255,
+          "like_count": 8021,
+          "listed_count": 2,
+          "media_count": 346,
+          "tweet_count": 1911
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚以禁毒、法律教育及损害减少 （harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识\n与反馈。\n\nTg频道\nhttps://t.co/hA2mF2O8UY\nDc交流群\nhttps://t.co/LUyYiEXLXn\n\n提问箱在「网址」那里",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/OyamaJournal",
+                "end": 90,
+                "expanded_url": "http://t.me/OyamaJournal",
+                "start": 67,
+                "url": "https://t.co/hA2mF2O8UY"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 120,
+                "expanded_url": "http://discord.gg/XmNt8AXCEb",
+                "start": 97,
+                "url": "https://t.co/LUyYiEXLXn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 23,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 0,
+                "url": "https://t.co/Sfk3xJ2Br8"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2129572058837438941",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129517972670849026/DkxaB0pO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5345,
+          "following_count": 7496,
+          "like_count": 1731,
+          "listed_count": 7,
+          "media_count": 76,
+          "tweet_count": 1749
+        },
+        "url": "https://t.co/Sfk3xJ2Br8",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

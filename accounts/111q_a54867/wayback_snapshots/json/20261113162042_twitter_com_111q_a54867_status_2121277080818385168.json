@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2121277080818385168",
+    "created_at": "2026-11-13T16:20:42.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:20:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121277080818385168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1222331950721064962",
+          "start": 3,
+          "username": "OcasoenelMAR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121277080818385168",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4878
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120910928162279662",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OcasoenelMAR: NADIE TE QUIERE CUANDO ESTÁS DEPRIMIDO. Podemos hablar todo el día sobre la salud mental y su importancia, pero en el mom…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2121277080818385168",
+        "created_at": "2026-11-13T16:20:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:20:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121277080818385168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1222331950721064962",
+              "start": 3,
+              "username": "OcasoenelMAR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121277080818385168",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4878
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120910928162279662",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OcasoenelMAR: NADIE TE QUIERE CUANDO ESTÁS DEPRIMIDO. Podemos hablar todo el día sobre la salud mental y su importancia, pero en el mom…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1222331950721064962",
+        "conversation_id": "2120910928162279662",
+        "created_at": "2026-11-12T16:05:44.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:05:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120910928162279662"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120910928162279662",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1679,
+          "impression_count": 438110,
+          "like_count": 20310,
+          "quote_count": 436,
+          "reply_count": 212,
+          "retweet_count": 4878
+        },
+        "reply_settings": "everyone",
+        "text": "NADIE TE QUIERE CUANDO ESTÁS DEPRIMIDO. Podemos hablar todo el día sobre la salud mental y su importancia, pero en el momento en que caes en una depresión, todos empiezan a alejarse. Te ven como alguien negativo, una carga, una persona demasiado pesada para lidiar con ella."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "任何一种选择也只是想让自己好好活下去\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2121277080818385168",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 1249,
+          "like_count": 7812,
+          "listed_count": 2,
+          "media_count": 354,
+          "tweet_count": 1873
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-29T01:34:18.000Z",
+        "description": "⠀⠀ ⠀⠀\n⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀𓆤",
+        "id": "1222331950721064962",
+        "is_identity_verified": true,
+        "location": "𓇼        ⚓︎  M83:W    ",
+        "most_recent_tweet_id": "2121241372141437283",
+        "name": "𝗔𝗹𝗹𝗶𝗲‎",
+        "pinned_tweet_id": "1898751366262063160",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1222331950721064962/1788680924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084894458923962368/DvY3YRB3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39933,
+          "following_count": 35,
+          "like_count": 158953,
+          "listed_count": 61,
+          "media_count": 1048,
+          "tweet_count": 15429
+        },
+        "url": "",
+        "username": "OcasoenelMAR",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

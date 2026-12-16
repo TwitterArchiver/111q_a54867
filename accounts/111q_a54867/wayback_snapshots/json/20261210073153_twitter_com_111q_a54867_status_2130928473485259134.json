@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2130928473485259134",
+    "created_at": "2026-12-10T07:31:53.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T08:31:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130928473485259134"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1454999559474720771",
+          "start": 3,
+          "username": "euniii_01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130928473485259134",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130677082040811899",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @euniii_01: 你再牛逼你能在买药/毒品的时候从来没被骗过钱吗🙂‍↕️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2130928473485259134",
+        "created_at": "2026-12-10T07:31:53.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:31:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130928473485259134"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1454999559474720771",
+              "start": 3,
+              "username": "euniii_01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130928473485259134",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130677082040811899",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @euniii_01: 你再牛逼你能在买药/毒品的时候从来没被骗过钱吗🙂‍↕️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1454999559474720771",
+        "conversation_id": "2130677082040811899",
+        "created_at": "2026-12-09T14:52:57.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:52:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130677082040811899"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130677082040811899",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5390,
+          "like_count": 104,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "你再牛逼你能在买药/毒品的时候从来没被骗过钱吗🙂‍↕️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2130928473485259134",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1953,
+          "following_count": 1260,
+          "like_count": 8063,
+          "listed_count": 2,
+          "media_count": 348,
+          "tweet_count": 1921
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-01T02:32:02.000Z",
+        "description": "我的情绪垃圾桶🚮…最爱pr80❣️\nbase new york🇺🇸纽约\n查主页互fo中⭕️求互fo🥹\n中文&ENG🆗한국어 조금❓",
+        "id": "1454999559474720771",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130889176602366121",
+        "name": "은이iii❄️（互fo中❣️",
+        "pinned_tweet_id": "2128169941836644697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454999559474720771/1791906075",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110031135019278336/0jHmBkgZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 132,
+          "like_count": 91,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 239
+        },
+        "url": "",
+        "username": "euniii_01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

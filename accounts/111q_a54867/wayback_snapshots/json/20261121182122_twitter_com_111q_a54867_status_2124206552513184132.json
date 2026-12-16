@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2124206552513184132",
+    "created_at": "2026-11-21T18:21:22.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T19:21:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124206552513184132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1941285865247932416",
+          "start": 3,
+          "username": "jonyjca1310"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124206552513184132",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 706
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123948393655341398",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jonyjca1310: Por tu salud mental, de verdad te aconsejo que no compliques demasiado las cosas, que no intentes adivinar lo que piensan…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2124206552513184132",
+        "created_at": "2026-11-21T18:21:22.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:21:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124206552513184132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1941285865247932416",
+              "start": 3,
+              "username": "jonyjca1310"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124206552513184132",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 706
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123948393655341398",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jonyjca1310: Por tu salud mental, de verdad te aconsejo que no compliques demasiado las cosas, que no intentes adivinar lo que piensan…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1941285865247932416",
+        "conversation_id": "2123948393655341398",
+        "created_at": "2026-11-21T01:15:32.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T02:15:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123948393655341398"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123948393655341398",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 723,
+          "impression_count": 75378,
+          "like_count": 4361,
+          "quote_count": 30,
+          "reply_count": 11,
+          "retweet_count": 706
+        },
+        "reply_settings": "everyone",
+        "text": "Por tu salud mental, de verdad te aconsejo que no compliques demasiado las cosas, que no intentes adivinar lo que piensan los demás, que no analices sus motivos, que no te sientas aludido, que no te importe cómo te juzgan los demás y que tampoco te metas en la vida de los demás."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2124206552513184132",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1960,
+          "following_count": 1242,
+          "like_count": 7822,
+          "listed_count": 2,
+          "media_count": 345,
+          "tweet_count": 1863
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-05T00:00:14.000Z",
+        "description": "",
+        "id": "1941285865247932416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124200591107011071",
+        "name": "Jonathan",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121672955478302721/hsbMJaH8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 2683,
+          "like_count": 15743,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 9182
+        },
+        "url": "",
+        "username": "jonyjca1310",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

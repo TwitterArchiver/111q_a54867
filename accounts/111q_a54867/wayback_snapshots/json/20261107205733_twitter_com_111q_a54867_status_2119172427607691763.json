@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2119172427607691763",
+    "created_at": "2026-11-07T20:57:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T21:57:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119172427607691763"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "547854736",
+          "start": 3,
+          "username": "janitabonita_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119172427607691763",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 707
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118861219935211779",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @janitabonita_: NADIE TE QUIERE CUANDO ESTÁS DEPRIMIDO. Podemos hablar todo el día sobre la salud mental y su importancia, pero en el mo…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2119172427607691763",
+        "created_at": "2026-11-07T20:57:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T21:57:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119172427607691763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "547854736",
+              "start": 3,
+              "username": "janitabonita_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119172427607691763",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 707
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118861219935211779",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @janitabonita_: NADIE TE QUIERE CUANDO ESTÁS DEPRIMIDO. Podemos hablar todo el día sobre la salud mental y su importancia, pero en el mo…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "547854736",
+        "conversation_id": "2118861219935211779",
+        "created_at": "2026-11-07T00:20:56.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T01:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118861219935211779"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118861219935211779",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 181,
+          "impression_count": 52540,
+          "like_count": 2666,
+          "quote_count": 59,
+          "reply_count": 46,
+          "retweet_count": 707
+        },
+        "reply_settings": "everyone",
+        "text": "NADIE TE QUIERE CUANDO ESTÁS DEPRIMIDO. Podemos hablar todo el día sobre la salud mental y su importancia, pero en el momento en que caes en una depresión, todos empiezan a alejarse. Te ven como alguien negativo, una carga, una persona demasiado pesada para lidiar con ella."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "任何一种选择也只是想让自己好好活下去\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2119172427607691763",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1966,
+          "following_count": 1246,
+          "like_count": 7727,
+          "listed_count": 2,
+          "media_count": 353,
+          "tweet_count": 1854
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-07T19:33:23.000Z",
+        "description": "⊹ ࣪ ˖ 𖹭 𝚂𝚘𝚕𝚘  𝚞𝚗𝚊  𝚌𝚑𝚒𝚌𝚊  𝚎𝚗  𝚜𝚞  𝚙𝚛𝚘𝚙𝚒𝚘  𝚖𝚞𝚗𝚍𝚒𝚝𝚘 𖹭 ⊹ ࣪ ˖\n⋆. 𐙚˚࿔ 𝓔𝓷 𝓸𝓽𝓻𝓪 𝓿𝓲𝓭𝓪 𝓶𝓲 𝓿𝓲𝓭𝓪  𝜗𝜚˚⋆ ⚘️❣️",
+        "id": "547854736",
+        "is_identity_verified": false,
+        "location": "🫦",
+        "most_recent_tweet_id": "2119164032657641705",
+        "name": "𝓙𝓪𝓷𝓲𝓽𝓪",
+        "pinned_tweet_id": "2118861320040706541",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/547854736/1793414152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116357600681869312/CIoc6-DO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8237,
+          "following_count": 10,
+          "like_count": 76955,
+          "listed_count": 27,
+          "media_count": 1127,
+          "tweet_count": 22989
+        },
+        "url": "",
+        "username": "janitabonita_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

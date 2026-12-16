@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2131822472479776913",
+    "created_at": "2026-12-12T18:44:19.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T19:44:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131822472479776913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "Oyama_Journal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131822472479776913",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131667044420489660",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oyama_Journal: 我非常讨厌别人玩躯体化这个梗，因为真的躯体化起来，真的真的非常非常难受"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2131822472479776913",
+        "created_at": "2026-12-12T18:44:19.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:44:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131822472479776913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "Oyama_Journal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131822472479776913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131667044420489660",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oyama_Journal: 我非常讨厌别人玩躯体化这个梗，因为真的躯体化起来，真的真的非常非常难受"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2131667044420489660",
+        "created_at": "2026-12-12T08:26:42.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T09:26:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131667044420489660"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131667044420489660",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 11411,
+          "like_count": 470,
+          "quote_count": 5,
+          "reply_count": 21,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "我非常讨厌别人玩躯体化这个梗，因为真的躯体化起来，真的真的非常非常难受"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "我是签签\n🚪99/200",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2131822472479776913",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1953,
+          "following_count": 1265,
+          "like_count": 8100,
+          "listed_count": 2,
+          "media_count": 350,
+          "tweet_count": 1940
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚以禁毒、法律教育及损害减少 （harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识\n与反馈。\n\nTg频道\nhttps://t.co/hA2mF2O8UY\nDc交流群\nhttps://t.co/LUyYiEXLXn\n\n提问箱在「网址」那里",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/OyamaJournal",
+                "end": 90,
+                "expanded_url": "http://t.me/OyamaJournal",
+                "start": 67,
+                "url": "https://t.co/hA2mF2O8UY"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 120,
+                "expanded_url": "http://discord.gg/XmNt8AXCEb",
+                "start": 97,
+                "url": "https://t.co/LUyYiEXLXn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 23,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 0,
+                "url": "https://t.co/Sfk3xJ2Br8"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2131741128177438911",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129517972670849026/DkxaB0pO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5609,
+          "following_count": 7472,
+          "like_count": 1891,
+          "listed_count": 6,
+          "media_count": 91,
+          "tweet_count": 1907
+        },
+        "url": "https://t.co/Sfk3xJ2Br8",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

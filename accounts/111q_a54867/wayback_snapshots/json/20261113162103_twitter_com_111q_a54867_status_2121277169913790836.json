@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2121239866344370596",
+    "created_at": "2026-11-13T16:21:03.000Z",
+    "display_text_range": [
+      26,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:21:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121277169913790836"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2062422985441738752",
+          "start": 0,
+          "username": "lingyuchu_"
+        },
+        {
+          "end": 25,
+          "id": "1695484339243618304",
+          "start": 12,
+          "username": "k_wdbqrwmcsi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121277169913790836",
+    "in_reply_to_user_id": "2062422985441738752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121239866344370596",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lingyuchu_ @k_wdbqrwmcsi 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121239848820563968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAoZ1haYAA3HbK.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2121239866344370596",
+        "created_at": "2026-11-13T16:21:03.000Z",
+        "display_text_range": [
+          26,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:21:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121277169913790836"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2062422985441738752",
+              "start": 0,
+              "username": "lingyuchu_"
+            },
+            {
+              "end": 25,
+              "id": "1695484339243618304",
+              "start": 12,
+              "username": "k_wdbqrwmcsi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121277169913790836",
+        "in_reply_to_user_id": "2062422985441738752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121239866344370596",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lingyuchu_ @k_wdbqrwmcsi 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121239848820563968"
+          ]
+        },
+        "author_id": "2062422985441738752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2121239866344370596",
+        "created_at": "2026-11-13T13:52:49.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121239866344370596"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/urlb4eISNr",
+              "end": 122,
+              "expanded_url": "https://x.com/lingyuchu_/status/2121239866344370596/photo/1",
+              "media_key": "3_2121239848820563968",
+              "start": 99,
+              "url": "https://t.co/urlb4eISNr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121239866344370596",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121239848820563968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 557,
+          "like_count": 31,
+          "quote_count": 1,
+          "reply_count": 30,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "300fo抽奖，谢谢大家\n\n一等奖：普瑞6000mg愈美12t\n\n二等奖：普瑞3600mg加愈美6t\n\n三等奖：普瑞1200ng加普瑞6t\n\n截止至下周五，关注评论加转发，用grok抽\n感谢直接喵 https://t.co/urlb4eISNr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "任何一种选择也只是想让自己好好活下去\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2121277169913790836",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 1250,
+          "like_count": 7813,
+          "listed_count": 2,
+          "media_count": 354,
+          "tweet_count": 1874
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-04T06:36:55.000Z",
+        "description": "赎罪之人｜oder｜双相｜🩸｜💊｜lgbt友好\n普瑞愈美停售十二月底开单💖查得严抱歉了\n互fo麻烦私信哟看到会回的🚬爱你们呦\n@lingbai23这是我的tg欢迎找我玩^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 63,
+                "username": "lingbai23"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lingyuchu_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lingyuchu_",
+                "start": 0,
+                "url": "https://t.co/vjgeoQ5qaN"
+              }
+            ]
+          }
+        },
+        "id": "2062422985441738752",
+        "is_identity_verified": false,
+        "location": "巨乳岛",
+        "most_recent_tweet_id": "2121273345241157829",
+        "name": "小澪savior（停售",
+        "pinned_tweet_id": "2121241821204590671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062422985441738752/1792368380",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121272498641874944/YFAqTLvd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 69,
+          "like_count": 1182,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 970
+        },
+        "url": "https://t.co/vjgeoQ5qaN",
+        "username": "lingyuchu_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-26T17:12:30.000Z",
+        "description": "",
+        "id": "1695484339243618304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121265023427502555",
+        "name": "ha2e1_",
+        "pinned_tweet_id": "1992241990755660207",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1695484339243618304/1791803891",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118200398712582144/LvnT3gix_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 163,
+          "like_count": 1807,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 221
+        },
+        "url": "",
+        "username": "k_wdbqrwmcsi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

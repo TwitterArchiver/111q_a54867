@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2119851750001942605",
+    "created_at": "2026-11-09T17:56:56.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T18:56:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119851750001942605"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/111q_a54867/st…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/111q_a54867/status/2051206273962848567",
+          "start": 23,
+          "url": "https://t.co/Om7DXSdn74"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119851750001942605",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2051206273962848567",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好想念啊，我现在只剩最后一盒yyy可吃了😭😭 https://t.co/Om7DXSdn74"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2051206251028348928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HHdZN7GbAAAveJT.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2119851750001942605",
+        "created_at": "2026-11-09T17:56:56.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:56:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119851750001942605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/111q_a54867/st…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/111q_a54867/status/2051206273962848567",
+              "start": 23,
+              "url": "https://t.co/Om7DXSdn74"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119851750001942605",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2051206273962848567",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好想念啊，我现在只剩最后一盒yyy可吃了😭😭 https://t.co/Om7DXSdn74"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2051206251028348928"
+          ]
+        },
+        "author_id": "1967887882384965632",
+        "conversation_id": "2051206273962848567",
+        "created_at": "2026-05-04T07:44:19.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-04T08:44:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2051206273962848567"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jFv5Tnd916",
+              "end": 29,
+              "expanded_url": "https://x.com/111q_a54867/status/2051206273962848567/photo/1",
+              "media_key": "3_2051206251028348928",
+              "start": 6,
+              "url": "https://t.co/jFv5Tnd916"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2051206273962848567",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2051206251028348928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 25468,
+          "like_count": 807,
+          "quote_count": 4,
+          "reply_count": 33,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "盐野义激推 https://t.co/jFv5Tnd916"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "任何一种选择也只是想让自己好好活下去\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2119851750001942605",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1966,
+          "following_count": 1243,
+          "like_count": 7741,
+          "listed_count": 2,
+          "media_count": 354,
+          "tweet_count": 1861
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

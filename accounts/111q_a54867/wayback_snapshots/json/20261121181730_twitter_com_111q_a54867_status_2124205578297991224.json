@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2123857205552460248",
+    "created_at": "2026-11-21T18:17:30.000Z",
+    "display_text_range": [
+      24,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T19:17:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124205578297991224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1814174084617666560",
+          "start": 0,
+          "username": "MianXue525"
+        },
+        {
+          "end": 23,
+          "id": "1755001666221600768",
+          "start": 12,
+          "username": "rok_nanora"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124205578297991224",
+    "in_reply_to_user_id": "1814174084617666560",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123857205552460248",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MianXue525 @rok_nanora 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1146,
+        "media_key": "3_2123857193892200449",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXl03XuaQAE_HsE.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2123857205552460248",
+        "created_at": "2026-11-21T18:17:30.000Z",
+        "display_text_range": [
+          24,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:17:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124205578297991224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1814174084617666560",
+              "start": 0,
+              "username": "MianXue525"
+            },
+            {
+              "end": 23,
+              "id": "1755001666221600768",
+              "start": 12,
+              "username": "rok_nanora"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124205578297991224",
+        "in_reply_to_user_id": "1814174084617666560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123857205552460248",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MianXue525 @rok_nanora 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123857193892200449"
+          ]
+        },
+        "author_id": "1814174084617666560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123857205552460248",
+        "created_at": "2026-11-20T19:13:11.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T20:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123857205552460248"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SnGXA79IKc",
+              "end": 92,
+              "expanded_url": "https://x.com/MianXue525/status/2123857205552460248/photo/1",
+              "media_key": "3_2123857193892200449",
+              "start": 69,
+              "url": "https://t.co/SnGXA79IKc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123857205552460248",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123857193892200449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4020,
+          "like_count": 122,
+          "quote_count": 0,
+          "reply_count": 93,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "❄️2444fo感谢～❄️\n抽点送diy❄️pr胶囊\n一等奖34t\n二等奖25t\n三等奖17t\n参与fo转赞\n爱来自不眠雪(￣∇￣)❄️ https://t.co/SnGXA79IKc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2124205578297991224",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1960,
+          "following_count": 1242,
+          "like_count": 7817,
+          "listed_count": 2,
+          "media_count": 345,
+          "tweet_count": 1861
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-19T05:43:11.000Z",
+        "description": "❄️♡⋰ ⋱♱⋰ ⋱♡⋰ ⋱♱⋰ ⋱♡⋰ ⋱♱⋰ ⋱♡ ❄️\n♡⋰ ♱💉od｜双向｜精分｜餐劵｜无性别❄️ ♱ ⋱♡\n♡ ❄️眠雪 09休学（回fo餐劵.od.跨妹.女孩子）❄️ ♡\n ♡⋰ 🌙 月は見ている時だけ存在💧 ⋱♡\n🐾♱❄️网站链接提问箱欢迎来玩🫶🏻❄️ ♱🐾",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/bu%E2%80%86mia…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/bu%E2%80%86mian%E2%80%86xue/clo",
+                "start": 0,
+                "url": "https://t.co/OazNmPBZyg"
+              }
+            ]
+          }
+        },
+        "id": "1814174084617666560",
+        "is_identity_verified": false,
+        "location": "距离你520米",
+        "most_recent_tweet_id": "2124096948408103117",
+        "name": "不眠雪❄️",
+        "pinned_tweet_id": "2123857205552460248",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1814174084617666560/1775774952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040922964645007360/CCSlCpXW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2545,
+          "following_count": 335,
+          "like_count": 1140,
+          "listed_count": 1,
+          "media_count": 246,
+          "tweet_count": 1243
+        },
+        "url": "https://t.co/OazNmPBZyg",
+        "username": "MianXue525",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-06T22:53:06.000Z",
+        "description": "病垢 | od | 自傷 | 討厭現實社交 | 討厭歧視 | 厭倦社會 | 休學 | 負能量 |  朋友很少想要朋友   歡迎同好互fo| 反旗を翻せ 世界を殺める僕らは死神さ︎ ︎❤︎︎",
+        "id": "1755001666221600768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124179234545602755",
+        "name": "繪rukon♰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755001666221600768/1707260730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1757251482192359424/a-wTR_a9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 331,
+          "like_count": 11101,
+          "listed_count": 2,
+          "media_count": 45,
+          "tweet_count": 376
+        },
+        "url": "",
+        "username": "rok_nanora",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

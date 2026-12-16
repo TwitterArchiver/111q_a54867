@@ -1,0 +1,429 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2126240875554668934",
+    "created_at": "2026-11-27T17:54:52.000Z",
+    "display_text_range": [
+      27,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:54:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126374209278689510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "949885601444020224",
+          "start": 0,
+          "username": "AnarchyUnity3"
+        },
+        {
+          "end": 26,
+          "id": "1577362467419611137",
+          "start": 15,
+          "username": "Retepa8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126374209278689510",
+    "in_reply_to_user_id": "949885601444020224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126240875554668934",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AnarchyUnity3 @Retepa8964 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2126240811268653056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHswKabQAAEsI9.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2126240844978212864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHsyH_aUAAylqq.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2126240861172494336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHszEUbcAA_kQQ.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2126240875554668934",
+        "created_at": "2026-11-27T17:54:52.000Z",
+        "display_text_range": [
+          27,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126374209278689510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "949885601444020224",
+              "start": 0,
+              "username": "AnarchyUnity3"
+            },
+            {
+              "end": 26,
+              "id": "1577362467419611137",
+              "start": 15,
+              "username": "Retepa8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126374209278689510",
+        "in_reply_to_user_id": "949885601444020224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126240875554668934",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnarchyUnity3 @Retepa8964 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126240811268653056",
+            "3_2126240844978212864",
+            "3_2126240861172494336"
+          ]
+        },
+        "author_id": "949885601444020224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126240875554668934",
+        "created_at": "2026-11-27T09:05:03.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126240875554668934"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X5utMnIKAs",
+              "end": 162,
+              "expanded_url": "https://x.com/AnarchyUnity3/status/2126240875554668934/photo/1",
+              "media_key": "3_2126240811268653056",
+              "start": 139,
+              "url": "https://t.co/X5utMnIKAs"
+            },
+            {
+              "display_url": "pic.x.com/X5utMnIKAs",
+              "end": 162,
+              "expanded_url": "https://x.com/AnarchyUnity3/status/2126240875554668934/photo/2",
+              "media_key": "3_2126240844978212864",
+              "start": 139,
+              "url": "https://t.co/X5utMnIKAs"
+            },
+            {
+              "display_url": "pic.x.com/X5utMnIKAs",
+              "end": 162,
+              "expanded_url": "https://x.com/AnarchyUnity3/status/2126240875554668934/photo/3",
+              "media_key": "3_2126240861172494336",
+              "start": 139,
+              "url": "https://t.co/X5utMnIKAs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126240875554668934",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126240811268653056"
+          },
+          {
+            "media_key": "3_2126240844978212864"
+          },
+          {
+            "media_key": "3_2126240861172494336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 5846,
+          "like_count": 139,
+          "quote_count": 3,
+          "reply_count": 113,
+          "retweet_count": 102
+        },
+        "reply_settings": "everyone",
+        "text": "因为想抽奖了所以要抽奖🎁抽点不要的，欢迎参加‍🔥有点杂‍就是。。\n一等奖：普瑞巴林原粉11g💝\n二等奖：普瑞巴林原粉7g‍🩹\n三等奖：加巴喷丁原粉100g🎃\n特赠：骨传导式耳机（因为我现在不用了\n参与方式：关注+评论+转发☃️\n因为抽的很多所以就11.30or12.1开奖🎉🎉 https://t.co/X5utMnIKAs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2126374220536143951",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1236,
+          "like_count": 7806,
+          "listed_count": 2,
+          "media_count": 345,
+          "tweet_count": 1873
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-07T06:09:10.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️恋人@8yellowmika8/正在期盼大麻与致幻剂合法化/提问https://t.co/Q0NvoZO8xm\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 59,
+                "username": "8yellowmika8"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 112,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 89,
+                "url": "https://t.co/Q0NvoZO8xm"
+              },
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 142,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 119,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/rdnIyxYAJs"
+              }
+            ]
+          }
+        },
+        "id": "949885601444020224",
+        "is_identity_verified": false,
+        "location": "tg找我",
+        "most_recent_tweet_id": "2126324888499810328",
+        "name": "安那其联盟的三次方👁️感官过载版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/949885601444020224/1793590483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 710,
+          "following_count": 228,
+          "like_count": 405,
+          "listed_count": 3,
+          "media_count": 35,
+          "tweet_count": 345
+        },
+        "url": "https://t.co/rdnIyxYAJs",
+        "username": "AnarchyUnity3",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-04T18:18:25.000Z",
+        "description": "＝阿瓜｜pc街机😻/都市传说/文史哲艺爱好者/生理女友好一切/后现代/神必学游客/oder/精分/数字游民?/查成分互fo 等待戈多@1212s1212bs1242\n👁你們怎麼辦，只有天知道。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 66,
+                "username": "1212s1212bs1242"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6qXKXLmztmUwZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6qXKXLmztmUwZTVl",
+                "start": 0,
+                "url": "https://t.co/5HTUylHRvt"
+              }
+            ]
+          }
+        },
+        "id": "1577362467419611137",
+        "is_identity_verified": false,
+        "location": "高原猫",
+        "most_recent_tweet_id": "2126358946952974528",
+        "name": "無機質水樂",
+        "pinned_tweet_id": "2008084757700395499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577362467419611137/1756231334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101293744683425792/WHovGnkv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1195,
+          "like_count": 35368,
+          "listed_count": 1,
+          "media_count": 294,
+          "tweet_count": 3469
+        },
+        "url": "https://t.co/5HTUylHRvt",
+        "username": "Retepa8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

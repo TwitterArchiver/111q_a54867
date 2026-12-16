@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2130654024978550829",
+    "created_at": "2026-12-10T07:32:16.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T08:32:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130928571405459932"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2116396531800743936",
+          "start": 0,
+          "username": "TIMnsio30"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130928571405459932",
+    "in_reply_to_user_id": "2116396531800743936",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130654024978550829",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TIMnsio30 吸吸"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3075,
+        "media_key": "3_2130654011317760001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGaiNvbMAElsvh.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2130654024978550829",
+        "created_at": "2026-12-10T07:32:16.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130928571405459932"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2116396531800743936",
+              "start": 0,
+              "username": "TIMnsio30"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130928571405459932",
+        "in_reply_to_user_id": "2116396531800743936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130654024978550829",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TIMnsio30 吸吸"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130654011317760001"
+          ]
+        },
+        "author_id": "2116396531800743936",
+        "conversation_id": "2130654024978550829",
+        "created_at": "2026-12-09T13:21:19.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:21:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130654024978550829"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OtppoCUMIl",
+              "end": 28,
+              "expanded_url": "https://x.com/TIMnsio30/status/2130654024978550829/photo/1",
+              "media_key": "3_2130654011317760001",
+              "start": 5,
+              "url": "https://t.co/OtppoCUMIl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130654024978550829",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130654011317760001"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 310,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "粉丝先吸 https://t.co/OtppoCUMIl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2130928571405459932",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1953,
+          "following_count": 1260,
+          "like_count": 8064,
+          "listed_count": 2,
+          "media_count": 348,
+          "tweet_count": 1922
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-31T05:09:01.000Z",
+        "description": "💊/记忆力很有点差/喜欢吃好吃的，爱好女，60kg，腰不好，oder，独立生活\n\n世界能待我好一点么，拜托了",
+        "id": "2116396531800743936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130663932776030622",
+        "name": "Tina",
+        "pinned_tweet_id": "2129116873996575037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116396531800743936/1796208945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116801823520796672/zvjdGPBE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 802,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 256
+        },
+        "url": "",
+        "username": "TIMnsio30",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

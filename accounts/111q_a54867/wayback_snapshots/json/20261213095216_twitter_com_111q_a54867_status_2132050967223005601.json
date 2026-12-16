@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2132009100401860970",
+    "created_at": "2026-12-13T09:52:16.000Z",
+    "display_text_range": [
+      22,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:52:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132050967223005601"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2130696994884890624",
+          "start": 0,
+          "username": "focx2f"
+        },
+        {
+          "end": 21,
+          "id": "2098001725835870208",
+          "start": 8,
+          "username": "drugabuser01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132050967223005601",
+    "in_reply_to_user_id": "2130696994884890624",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132009100401860970",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@focx2f @drugabuser01 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2132009051546644480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZq779a8AAXUYP.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2132009100401860970",
+        "created_at": "2026-12-13T09:52:16.000Z",
+        "display_text_range": [
+          22,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:52:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132050967223005601"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2130696994884890624",
+              "start": 0,
+              "username": "focx2f"
+            },
+            {
+              "end": 21,
+              "id": "2098001725835870208",
+              "start": 8,
+              "username": "drugabuser01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132050967223005601",
+        "in_reply_to_user_id": "2130696994884890624",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132009100401860970",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@focx2f @drugabuser01 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132009051546644480"
+          ]
+        },
+        "author_id": "2130696994884890624",
+        "conversation_id": "2132009100401860970",
+        "created_at": "2026-12-13T07:05:55.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:05:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132009100401860970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zAA04ydHyX",
+              "end": 75,
+              "expanded_url": "https://x.com/fo68dd/status/2132009100401860970/photo/1",
+              "media_key": "3_2132009051546644480",
+              "start": 52,
+              "url": "https://t.co/zAA04ydHyX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132009100401860970",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132009051546644480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 843,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "把攒的pr都出了吧，最低40包邮，等100fo搞个抽奖，这次多抽几个，也可以转成40r🥹点赞即可参与哦 https://t.co/zAA04ydHyX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2132050967223005601",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1953,
+          "following_count": 1264,
+          "like_count": 8104,
+          "listed_count": 2,
+          "media_count": 350,
+          "tweet_count": 1942
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-09T16:13:48.000Z",
+        "description": "欢迎同类互fo🏳️‍⚧️，直fo就是喜欢你呀🥹\n已hrt/injp\n精神不是很好，不太喜欢健全人（其实我们才是健全人🤓",
+        "id": "2130696994884890624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132009100401860970",
+        "name": "旧时光🏳️‍⚧️（互fo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2130696994884890624/1797145608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132009272167059456/yM_M_WBp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113,
+          "following_count": 127,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "focx2f",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T10:54:49.000Z",
+        "description": "我是若！很高兴认识推上的uu🥹❤️‍🔥这是一条简要的个人属性👇\n08 | 生理女心理无性 | 友好一切😽 |  双相伴混合特征 | 温良 | 💊全肯定😻 希望你能再靠近我一点点，了解更多简介上没有的我！😼😼\n愿望是未来某天lsd大麻ecstasy合法化、、我直接当小兵刷了😋\n\n我给x当pyq刷了",
+        "id": "2098001725835870208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132046990233964876",
+        "name": "DRUG ABUSER",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098001725835870208/1790575045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098003480896274432/fy57aJhr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 229,
+          "like_count": 5325,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 1046
+        },
+        "url": "",
+        "username": "drugabuser01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

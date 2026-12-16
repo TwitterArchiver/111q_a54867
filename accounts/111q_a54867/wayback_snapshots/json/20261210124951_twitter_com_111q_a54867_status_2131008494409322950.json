@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2131008494409322950",
+    "created_at": "2026-12-10T12:49:51.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T13:49:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131008494409322950"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2001720933388800000",
+          "start": 3,
+          "username": "pmshn9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131008494409322950",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130874249774817588",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pmshn9: 回避型回你妈避里去 好不好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2131008494409322950",
+        "created_at": "2026-12-10T12:49:51.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T13:49:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131008494409322950"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2001720933388800000",
+              "start": 3,
+              "username": "pmshn9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131008494409322950",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130874249774817588",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pmshn9: 回避型回你妈避里去 好不好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001720933388800000",
+        "conversation_id": "2130874249774817588",
+        "created_at": "2026-12-10T03:56:25.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T04:56:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130874249774817588"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130874249774817588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 33478,
+          "like_count": 640,
+          "quote_count": 12,
+          "reply_count": 41,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "回避型回你妈避里去 好不好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "我是签签\n🚪99/200",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2131008494409322950",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1954,
+          "following_count": 1261,
+          "like_count": 8065,
+          "listed_count": 2,
+          "media_count": 348,
+          "tweet_count": 1923
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-18T18:27:42.000Z",
+        "description": "@Gshyovo\n怨天 怨地 怨缘 怨命 怨己",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 8,
+                "start": 0,
+                "username": "Gshyovo"
+              }
+            ]
+          }
+        },
+        "id": "2001720933388800000",
+        "is_identity_verified": false,
+        "location": "枫华谷",
+        "most_recent_tweet_id": "2130992692566061435",
+        "name": "厌",
+        "pinned_tweet_id": "2108440532670136528",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001720933388800000/1795014240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099041948908793856/v510qg8G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1474,
+          "following_count": 185,
+          "like_count": 5563,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 726
+        },
+        "url": "",
+        "username": "pmshn9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

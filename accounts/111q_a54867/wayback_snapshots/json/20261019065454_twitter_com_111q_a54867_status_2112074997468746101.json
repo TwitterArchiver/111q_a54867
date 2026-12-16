@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2112074997468746101",
+    "created_at": "2026-10-19T06:54:54.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:54:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112074997468746101"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/seraphinexe/st…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/seraphinexe/status/2111530837649031445",
+          "start": 17,
+          "url": "https://t.co/lvaeuEpbvX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112074997468746101",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111530837649031445",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你往这句话里面加了什么😭我好心酸 https://t.co/lvaeuEpbvX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2112074997468746101",
+        "created_at": "2026-10-19T06:54:54.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:54:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112074997468746101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/seraphinexe/st…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/seraphinexe/status/2111530837649031445",
+              "start": 17,
+              "url": "https://t.co/lvaeuEpbvX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112074997468746101",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111530837649031445",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你往这句话里面加了什么😭我好心酸 https://t.co/lvaeuEpbvX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1670322365912461313",
+        "conversation_id": "2111530837649031445",
+        "created_at": "2026-10-17T18:52:36.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111530837649031445"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111530837649031445",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 51128,
+          "like_count": 2683,
+          "quote_count": 18,
+          "reply_count": 130,
+          "retweet_count": 454
+        },
+        "reply_settings": "everyone",
+        "text": "没关系呀 我的童年本来就充满暴力争吵和恐惧 我缺少一切有关于爱的东西 就连你也没有给过我 所以我不怪你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "description": "小众活法不喜勿喷\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoenXvj"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低精力，喜欢我就打钱让我过得幸福，谢谢",
+        "most_recent_tweet_id": "2112074997468746101",
+        "name": "ari",
+        "pinned_tweet_id": "2072729903666266538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1778626097",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054167257560035328/mfmG5jat_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1977,
+          "following_count": 1241,
+          "like_count": 7619,
+          "listed_count": 2,
+          "media_count": 349,
+          "tweet_count": 1815
+        },
+        "url": "https://t.co/rc5JoenXvj",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-18T06:47:55.000Z",
+        "description": "有些昨天是今天渴望的明天",
+        "id": "1670322365912461313",
+        "is_identity_verified": false,
+        "location": "柏林",
+        "most_recent_tweet_id": "2112071495023489186",
+        "name": "郁闷的土豆",
+        "pinned_tweet_id": "2070016020941811851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670322365912461313/1791308371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107527583835553792/6xGlo-1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3214,
+          "following_count": 121,
+          "like_count": 8003,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 867
+        },
+        "url": "",
+        "username": "Seraphinexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

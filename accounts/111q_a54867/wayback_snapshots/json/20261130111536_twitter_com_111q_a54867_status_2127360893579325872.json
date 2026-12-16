@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967887882384965632",
+    "conversation_id": "2127058106685509676",
+    "created_at": "2026-11-30T11:15:36.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:15:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127360893579325872"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2068545750003576832",
+          "start": 0,
+          "username": "nanaserezo3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127360893579325872",
+    "in_reply_to_user_id": "2068545750003576832",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127264548256350382",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nanaserezo3 宝宝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967887882384965632",
+        "conversation_id": "2127058106685509676",
+        "created_at": "2026-11-30T11:15:36.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:15:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127360893579325872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2068545750003576832",
+              "start": 0,
+              "username": "nanaserezo3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127360893579325872",
+        "in_reply_to_user_id": "2068545750003576832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127264548256350382",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nanaserezo3 宝宝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068545750003576832",
+        "conversation_id": "2127058106685509676",
+        "created_at": "2026-11-30T04:52:45.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T05:52:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127264548256350382"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1967887882384965632",
+              "start": 0,
+              "username": "111q_a54867"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127264548256350382",
+        "in_reply_to_user_id": "1967887882384965632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127058106685509676",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@111q_a54867 妈妈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T09:47:03.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Jōetsu, Niigata, Japan",
+              "geo": {
+                "coordinates": [
+                  138.23642,
+                  37.14828
+                ],
+                "type": "Point"
+              },
+              "locality": "Jōetsu",
+              "region": "Niigata"
+            }
+          ]
+        },
+        "description": "我是签签\n🚪99/200好处是认识我和可以聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/111q_a54867",
+                "end": 23,
+                "expanded_url": "https://ngl.link/111q_a54867",
+                "start": 0,
+                "url": "https://t.co/rc5JoeovkR"
+              }
+            ]
+          }
+        },
+        "id": "1967887882384965632",
+        "is_identity_verified": false,
+        "location": "低浮上",
+        "most_recent_tweet_id": "2127360893579325872",
+        "name": "ari",
+        "pinned_tweet_id": "2113894934352920922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967887882384965632/1792602167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1239,
+          "like_count": 7854,
+          "listed_count": 2,
+          "media_count": 346,
+          "tweet_count": 1880
+        },
+        "url": "https://t.co/rc5JoeovkR",
+        "username": "111q_a54867",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T04:06:06.000Z",
+        "description": "我是灵草！165 90坐标湖北但经常去江浙沪 欢迎来约爸爸活ENTP 过门请直接甩口令红包/赞赏码！感谢过门 ꒦ິ^꒦ິ 第三个转生号 线下价格和🚪置顶都有写哦！地雷系/vintage/kidcore/我o我割 我是精神病休学女孩求投喂 我真的没钱活着了...所以下海了求过门呀TT可验证门无上限给的越多我越爱你！！！",
+        "id": "2068545750003576832",
+        "is_identity_verified": false,
+        "location": "🚪88/258/520/1314♡可验证",
+        "most_recent_tweet_id": "2127264548256350382",
+        "name": "灵草来的",
+        "pinned_tweet_id": "2068554199437328641",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068545750003576832/1782015245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068802949720227840/VXV5dldt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 121,
+          "like_count": 285,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 102
+        },
+        "url": "",
+        "username": "nanaserezo3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
